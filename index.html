@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TRAVEL BUCKET LIST</title>
+
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Google Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f7fa;
+      color: #8ad411;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: #0c4074;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding-bottom: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px blue;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: green;
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      color: #d80d7d;
+      padding: 15px 10px 5px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #d4a60d;
+      padding: 0 15px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .card img {
+        height: 180px;
+      }
+    }
+
+    /* 🔹 Social Icons Style */
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .social-icons a {
+      font-size: 28px;
+      color: white;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      transition: 0.4s ease;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgb(228, 6, 6);
+    }
+
+    .facebook {
+      background: #3b5998;
+    }
+    .twitter {
+      background: #1da1f2;
+    }
+    .instagram {
+      background: radial-gradient(
+        circle at 30% 107%,
+        #fdf497 0%,
+        #fdf497 5%,
+        #fd5949 45%,
+        #d6249f 60%,
+        #285aeb 90%
+      );
+    }
+    .linkedin {
+      background: #0077b5;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.2);
+      box-shadow: 0 6px 12px rgba(7, 235, 159, 0.3);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.95rem;
+      color: #330786;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌍 MY TRAVEL BUCKET LIST</h1>
+
+  <div class="grid">
+    <div class="card">
+      <img src="BIG TEMPLE.jfif" alt="Brihadeeswarar Temple in Tamil Nadu">
+      <h2>Brihadeeswarar Temple, Tamil Nadu</h2>
+      <p>A UNESCO World Heritage site in Thanjavur, this ancient temple is known for its grand architecture and rich Chola history.</p>
+    </div>
+
+    <div class="card">
+      <img src="ALAPPUZHA1.jfif" alt="Houseboat cruise in Alleppey Backwaters, Kerala">
+      <h2>Alleppey Backwaters, Kerala</h2>
+      <p>Famous for its scenic houseboat cruises, lush greenery, and calm backwaters, Alleppey is perfect for a relaxing getaway.</p>
+    </div>
+
+    <div class="card">
+      <img src="MAHARASTRA LONAVALA HILL.jfif" alt="Lonavala hills with green valleys">
+      <h2>Lonavala Hills, Maharashtra</h2>
+      <p>A popular hill station near Mumbai and Pune, known for waterfalls, green valleys, and monsoon trekking spots.</p>
+    </div>
+
+    <div class="card">
+      <img src="RANN OF KUTCH.jfif" alt="White salt desert of Rann of Kutch">
+      <h2>Rann of Kutch, Gujarat</h2>
+      <p>A stunning white salt desert that comes alive during the Rann Utsav with cultural events, camel rides, and folk music.</p>
+    </div>
+  </div>
+
+  <!-- 🔹 Social Media Icons Section -->
+  <div class="social-icons">
+    <a href="https://facebook.com" class="facebook" target="_blank">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://twitter.com" class="twitter" target="_blank">
+      <i class="fab fa-twitter"></i>
+    </a>
+    <a href="https://www.instagram.com/masha10813?igsh=aGZ1djA1ajBreWo4" class="instagram" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://linkedin.com" class="linkedin" target="_blank">
+      <i class="fab fa-linkedin-in"></i>
+    </a>
+  </div>
+
+  <footer>
+    <p>Tribute to TRAVEL BUCKET – Created by <strong>AKALYA</strong></p>
+  </footer>
+
+</body>
+</html>
